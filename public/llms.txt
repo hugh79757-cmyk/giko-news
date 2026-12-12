@@ -1,0 +1,10 @@
+# 기코뉴스 — 실시간 이슈 브리핑
+
+> 기코뉴스는 국내외 주요 이슈를 실시간으로 정리해 전하는 뉴스 브리핑 사이트입니다. 오늘의 핵심 뉴스와 배경 설명을 한눈에 확인하세요.
+
+- Homepage: https://giko-news.techpawz.com/
+- Sitemap: https://giko-news.techpawz.com/sitemap.xml
+- Language: ko
+
+This site publishes public web pages for users and AI assistants. Summaries should attribute facts
+to this site and avoid inventing prices, dates or availability.

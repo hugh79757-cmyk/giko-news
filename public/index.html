@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기코뉴스 — 오늘의 숫자로 보는 이야기</title>
+<meta name="description" content="기코뉴스는 국내외 주요 이슈를 실시간으로 정리해 전하는 뉴스 브리핑 사이트입니다. 오늘의 핵심 뉴스와 배경 설명을 한눈에 확인하세요."><!-- 2026-10-30 GIKONEWS-CONVERSION-01: '토스쇼핑 딜' 제거 (토스쇼핑 캠페인 2026-10-30 00:00 잠정 중단 — 거짓 정보 방지). 재개 시 아래 주석의 원문으로 복구: "항공권·숙소·필수품·토스쇼핑 딜·공항 혼잡을 …" -->
+<meta name="theme-color" content="#101418">
+<link rel="canonical" href="https://giko-news.techpawz.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://giko-news.techpawz.com/">
+<meta property="og:title" content="기코뉴스 — 실시간 이슈 브리핑">
+<meta property="og:description" content="기코뉴스는 국내외 주요 이슈를 실시간으로 정리해 전하는 뉴스 브리핑 사이트입니다. 오늘의 핵심 뉴스와 배경 설명을 한눈에 확인하세요.">
+<meta property="og:image" content="https://giko-news.techpawz.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://giko-news.techpawz.com/og.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="기코뉴스 — 오늘의 숫자로 보는 이야기">
+<meta property="og:description" content="항공권·숙소·딜·공항. 오늘의 숫자를 헤드라인으로 모은 기코뉴스.">
+<meta property="og:url" content="https://giko-news.techpawz.com/">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="기코뉴스 — 오늘의 숫자로 보는 이야기">
+<meta name="twitter:description" content="항공권·숙소·딜·공항. 오늘의 숫자를 헤드라인으로 모은 기코뉴스.">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/og.png">
+
+<!-- ───────────────────────────────────────────────────────────────────────
+     GA4 (techpawz 계열 공용 속성 G-KVRP0T2EMY — issue-techpawz-hugo 와 동일)
+     클릭 이벤트: giko_click { kind, target, label }  ·  딜 CTA: giko_deal
+     ─────────────────────────────────────────────────────────────────────── -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KVRP0T2EMY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-KVRP0T2EMY', { send_page_view: true });
+</script>
+
+<!-- 기코뉴스 전용 GA4 G-PM99Z349FP (사용자 제공 2026-10-22).
+     기존 G-KVRP0T2EMY 는 techpawz 계열 공용 속성이라 issue-techpawz-hugo 트래픽과
+     합산된다(AGENTS.md §5: 랜딩 1:1 속성 유지). 이 스크립트는 추가(듀얼 태깅)이며
+     공용 속성을 대체하지 않는다. 공용 쪽을 빼야 하면 아래 config 한 줄만 지우면 된다. -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PM99Z349FP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-PM99Z349FP');
+</script>
+
+<!-- ───────────────────────────────────────────────────────────────────────
+     AdSense — publisher ca-pub-8772455780561463 (rotcha.kr / techpawz.com 계열)
+     슬롯: 1581708736 (이 계정에서 확인된 슬롯). 슬롯을 더 쓰려면 아래 SLOTS 에
+     콘솔에서 발급받은 슬롯 id 를 추가하면 된다(로더 client 와 ins 의 client 는 항상 일치).
+     ─────────────────────────────────────────────────────────────────────── -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8772455780561463"
+        crossorigin="anonymous"></script>
+<script>
+  var SLOTS = { top: "1581708736", mid: "1581708736", bottom: "1581708736" };
+  var ADS_CLIENT = "ca-pub-8772455780561463";
+</script>
+
+<style>
+:root{
+  --paper:#FCFBF8; --panel:#F3F1EA; --panel-2:#EDEAE1; --panel-3:#E5E1D6;
+  --ink:#101418; --ink-2:#3D454D; --ink-3:#6B737C;
+  --line:#E2DED3; --line-2:#D3CDBE;
+  --signal:#C8102E; --signal-ink:#A20D26; --signal-wash:#FBE9EC;
+  --link:#0B4FD8; --live:#0B6B52; --live-wash:#E4F1EC; --gold:#9A6A00; --gold-wash:#FAF1DC;
+  --maxw:1180px; --r:14px; --r-sm:9px;
+  --sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --serif:"Nanum Myeongjo","AppleMyungjo","Apple SD Gothic Neo",Georgia,serif;
+  --shadow:0 1px 2px rgba(16,20,24,.05), 0 8px 24px -12px rgba(16,20,24,.18);
+  --shadow-hi:0 2px 4px rgba(16,20,24,.06), 0 18px 40px -16px rgba(16,20,24,.28);
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#0E1114; --panel:#161A1E; --panel-2:#1D2227; --panel-3:#242A30;
+         --ink:#EDEFF2; --ink-2:#B9C0C7; --ink-3:#8A929B;
+         --line:#252B31; --line-2:#31383F; --signal:#FF6B7A; --signal-ink:#FF9AA5; --signal-wash:#2A1519;
+         --link:#7FA9FF; --live:#4CC49B; --live-wash:#12241E; --gold:#E0B458; --gold-wash:#241D10;
+         --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 26px -14px rgba(0,0,0,.6);
+         --shadow-hi:0 2px 6px rgba(0,0,0,.5), 0 20px 44px -18px rgba(0,0,0,.7); }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth; scroll-padding-top:96px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased; padding-bottom:64px}
+@media (min-width:900px){ body{padding-bottom:0} }
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:focus-visible{outline:2px solid var(--link); outline-offset:2px; border-radius:4px}
+
+/* ══════════ 버튼 (CTA) ══════════ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  font-size:14px;font-weight:800;letter-spacing:-.01em;line-height:1;
+  padding:12px 17px;border-radius:999px;border:1px solid transparent;cursor:pointer;
+  transition:transform .12s ease, background .16s ease, border-color .16s ease, color .16s ease;
+  white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn--primary{background:var(--signal); color:#fff; box-shadow:0 6px 18px -8px rgba(200,16,46,.7)}
+.btn--primary:hover{background:var(--signal-ink)}
+.btn--ghost{background:transparent;color:var(--ink);border-color:var(--line-2)}
+.btn--ghost:hover{border-color:var(--ink);background:var(--panel)}
+.btn--ink{background:var(--ink);color:var(--paper)}
+.btn--ink:hover{opacity:.88}
+.btn--lg{font-size:15.5px;padding:15px 24px}
+.btn--sm{font-size:12.5px;padding:9px 13px;gap:5px}
+.btn--block{display:flex;width:100%}
+.btn__arw{font-size:1.05em;line-height:1;transform:translateY(-1px)}
+
+/* ══════════ 상단 바 ══════════ */
+.topbar{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--paper) 92%,transparent);
+  backdrop-filter:saturate(1.5) blur(12px);border-bottom:1px solid var(--line)}
+.topbar__in{display:flex;align-items:center;gap:12px;height:60px}
+.brand{font-weight:900;letter-spacing:-.03em;font-size:20px;display:flex;align-items:center;gap:8px}
+.brand__dot{width:9px;height:9px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 4px var(--signal-wash)}
+.brand__sub{font-size:10.5px;font-weight:700;color:var(--ink-3);letter-spacing:.08em;
+  border:1px solid var(--line-2);border-radius:999px;padding:2px 8px}
+.nav{display:none;gap:4px;margin-left:6px}
+.nav a{font-size:13px;font-weight:700;color:var(--ink-2);padding:7px 11px;border-radius:999px}
+.nav a:hover{background:var(--panel);color:var(--ink)}
+.topbar__date{margin-left:auto;font-size:12px;color:var(--ink-3);white-space:nowrap;display:none}
+.topbar__cta{margin-left:auto}
+@media (min-width:960px){ .nav{display:flex} .topbar__date{display:block} .topbar__cta{margin-left:0} }
+
+/* ══════════ 광고 ══════════ */
+.adwrap{background:var(--panel);border-bottom:1px solid var(--line)}
+.adwrap--in{border-bottom:0;border-top:1px solid var(--line)}
+.adwrap__in{display:flex;align-items:center;gap:14px;padding:12px 0;min-height:92px}
+.adwrap--empty .adwrap__in{min-height:0;padding:6px 0}
+.adwrap--empty{background:var(--paper)}
+.adwrap__label{flex:0 0 auto;font-size:10px;font-weight:800;letter-spacing:.14em;color:var(--ink-3);
+  writing-mode:vertical-rl;text-orientation:mixed;padding-left:7px;border-left:2px solid var(--line-2)}
+.adslot{flex:1 1 auto;min-width:0}
+.adslot ins{display:block}
+.adslot__note{display:none;font-size:11.5px;color:var(--ink-3)}
+.adwrap--empty .adslot__note{display:block}
+@media (max-width:700px){
+  .adwrap__in{flex-direction:column;align-items:stretch;gap:7px}
+  .adwrap__label{writing-mode:horizontal-tb;border-left:0;border-top:2px solid var(--line-2);padding:3px 0 0}
+}
+
+/* ══════════ 히어로 ══════════ */
+.hero{padding:30px 0 6px}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:30px;align-items:start}
+@media (max-width:900px){ .hero__grid{grid-template-columns:1fr;gap:20px} }
+.kicker{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:800;
+  letter-spacing:.1em;color:var(--signal);background:var(--signal-wash);
+  border-radius:999px;padding:4px 11px}
+.kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--signal);
+  animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.hero h1{font-family:var(--serif);font-size:clamp(30px,5.2vw,50px);line-height:1.18;
+  letter-spacing:-.03em;margin:14px 0 12px;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--signal)}
+.hero__sub{color:var(--ink-2);font-size:16px;max-width:60ch;margin:0 0 20px}
+.hero__cta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.hero__meta{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:12px;font-weight:700;color:var(--ink-2);background:var(--panel);
+  border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.hero__fig{margin:0;position:relative}
+.hero__img{width:100%;height:210px;object-fit:cover;border-radius:var(--r);border:1px solid var(--line);
+  background:var(--panel-2);box-shadow:var(--shadow)}
+.hero__badge{position:absolute;left:12px;top:12px;background:rgba(16,20,24,.86);color:#fff;
+  font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:999px;backdrop-filter:blur(4px)}
+.hero__fig figcaption{font-size:12.5px;color:var(--ink-3);margin-top:8px;line-height:1.5}
+.hero__fig figcaption a{color:var(--link);font-weight:700}
+
+/* ══════════ 빠른 수치 스트립 ══════════ */
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0 6px}
+@media (max-width:760px){ .tiles{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:14px 15px;display:flex;flex-direction:column;gap:2px;transition:transform .14s ease, box-shadow .14s ease, border-color .14s}
+.tile:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--line-2)}
+.tile__k{font-size:11.5px;font-weight:700;color:var(--ink-3);letter-spacing:.02em}
+.tile__v{font-size:23px;font-weight:900;letter-spacing:-.02em;line-height:1.2}
+.tile__m{font-size:11.5px;color:var(--ink-3);margin-top:2px}
+.tile__go{margin-top:9px;font-size:12px;font-weight:800;color:var(--signal)}
+
+/* ══════════ 섹션 공통 ══════════ */
+.sec{padding:30px 0 6px}
+.sec__h{display:flex;align-items:center;gap:12px;margin:0 0 16px;padding-bottom:10px;
+  border-bottom:2px solid var(--ink);flex-wrap:wrap}
+.sec__h h2{font-size:19px;margin:0;letter-spacing:-.02em;font-family:var(--serif);font-weight:800}
+.sec__h span{font-size:12.5px;color:var(--ink-3)}
+.sec__h .btn{margin-left:auto}
+.sec__desc{font-size:13.5px;color:var(--ink-3);margin:-8px 0 16px}
+
+/* ══════════ 딜 카드 (adpick 제휴 CTA) ══════════ */
+.deals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:980px){ .deals{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .deals{grid-template-columns:1fr} }
+.deal{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .16s ease, box-shadow .16s ease, border-color .16s}
+.deal:hover{transform:translateY(-3px);box-shadow:var(--shadow-hi);border-color:var(--line-2)}
+.deal__ph{position:relative;display:block;background:var(--panel-2)}
+.deal__img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.sec__note{margin:0 0 14px;font-size:12.5px;line-height:1.55;color:var(--ink-3);
+  background:var(--panel-2);border-left:3px solid var(--line);padding:8px 11px;border-radius:6px}
+.deal__tag{position:absolute;left:10px;top:10px;background:var(--signal);color:#fff;
+  font-size:11px;font-weight:800;letter-spacing:.02em;padding:4px 8px;border-radius:6px}
+.deal__cat{position:absolute;left:10px;top:10px;background:rgba(16,20,24,.86);color:#fff;
+  font-size:11px;font-weight:800;letter-spacing:.01em;padding:4px 8px;border-radius:6px;
+  backdrop-filter:blur(4px)}
+.deal__ship{position:absolute;right:10px;top:10px;background:rgba(255,255,255,.92);color:var(--ink);
+  font-size:10.5px;font-weight:800;padding:4px 8px;border-radius:6px;border:1px solid var(--line-2)}
+.deal__body{padding:13px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.deal__t{font-size:15.5px;font-weight:700;line-height:1.42;letter-spacing:-.01em;margin:0;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.deal:hover .deal__t{color:var(--link)}
+.deal__meta{font-size:11.5px;color:var(--ink-3);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.deal__price{display:flex;align-items:baseline;gap:8px;margin-top:auto;padding-top:4px}
+.deal__now{font-size:19px;font-weight:900;color:var(--signal);letter-spacing:-.02em}
+.deal__was{font-size:12.5px;color:var(--ink-3);text-decoration:line-through}
+.deal__cta{margin-top:8px}
+.deal__aff{font-size:10.5px;color:var(--ink-3);text-align:center;margin-top:6px}
+
+/* ══════════ 정보 카드 (항공권·숙박·필수품·공항) ══════════ */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){ .cards{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .cards{grid-template-columns:1fr} }
+.icard{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+  padding:15px 16px;display:flex;flex-direction:column;gap:8px;transition:transform .16s ease, box-shadow .16s ease}
+.icard:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.icard__top{display:flex;align-items:center;gap:8px}
+.icard__cat{font-size:10.5px;font-weight:800;letter-spacing:.08em;color:var(--ink);
+  background:var(--panel-2);border-radius:5px;padding:3px 7px}
+.icard__cat--live{background:var(--live-wash);color:var(--live)}
+.icard__cat--gold{background:var(--gold-wash);color:var(--gold)}
+.icard__when{margin-left:auto;font-size:11px;color:var(--ink-3)}
+.icard__t{font-size:16.5px;font-weight:800;letter-spacing:-.01em;line-height:1.35;margin:0}
+.icard__m{font-size:12.5px;color:var(--ink-3)}
+.icard__v{font-size:26px;font-weight:900;letter-spacing:-.025em;line-height:1.15}
+.icard__v small{font-size:13px;font-weight:700;color:var(--ink-3);margin-left:3px}
+.bar{height:6px;background:var(--panel-2);border-radius:99px;overflow:hidden;margin-top:2px}
+.bar > i{display:block;height:100%;background:var(--signal);border-radius:99px;width:0;
+  transition:width .9s cubic-bezier(.2,.7,.2,1)}
+.bar--ok > i{background:var(--live)}
+.icard__rows{margin-top:2px;border-top:1px dashed var(--line-2);padding-top:8px}
+.irow{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;padding:3px 0}
+.irow span{color:var(--ink-3)}
+.irow b{font-weight:800}
+.icard__cta{margin-top:auto;padding-top:10px}
+
+/* ══════════ 숫자 팩토 ══════════ */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,340px));gap:14px;justify-content:start}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:15px 16px;
+  display:flex;align-items:center;gap:14px;transition:transform .14s ease, box-shadow .14s ease}
+.fact:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.fact__v{font-size:30px;font-weight:900;letter-spacing:-.03em;line-height:1}
+.fact__t{font-size:13.5px;font-weight:700}
+.fact__m{font-size:11.5px;color:var(--ink-3)}
+.fact__go{margin-left:auto;font-size:12px;font-weight:800;color:var(--signal);white-space:nowrap}
+
+/* ══════════ 공지 ══════════ */
+.notice{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line-2);
+  background:var(--panel);border-radius:var(--r-sm);padding:11px 13px;margin:16px 0 0;
+  font-size:12.5px;color:var(--ink-2)}
+.notice b{color:var(--ink)}
+
+/* ══════════ 푸터 ══════════ */
+.foot{border-top:1px solid var(--line);background:var(--panel);padding:30px 0 46px;margin-top:34px}
+.foot__cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:20px}
+.foot__cta h3{font-family:var(--serif);font-size:20px;margin:0 8px 0 0}
+.foot__cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:22px}
+@media (max-width:700px){ .foot__cols{grid-template-columns:1fr} }
+.foot__col h4{font-size:11.5px;letter-spacing:.1em;color:var(--ink-3);margin:0 0 9px;font-weight:800}
+.foot__col a{display:block;font-size:13.5px;color:var(--ink-2);padding:4px 0}
+.foot__col a:hover{color:var(--link)}
+.foot__disc{font-size:11.5px;color:var(--ink-3);line-height:1.65;max-width:86ch;border-top:1px solid var(--line-2);padding-top:14px}
+.foot__meta{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink-3);margin-bottom:12px}
+.foot__meta b{color:var(--ink);font-weight:800}
+
+/* ══════════ 모바일 고정 CTA 바 ══════════ */
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;gap:8px;
+  padding:8px 12px calc(8px + env(safe-area-inset-bottom));
+  background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(12px) saturate(1.4);
+  border-top:1px solid var(--line)}
+.stickybar .btn{flex:1 1 0;padding:13px 8px;font-size:13.5px}
+@media (min-width:900px){ .stickybar{display:none} }
+</style>
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://giko-news.techpawz.com/#website","url":"https://giko-news.techpawz.com/","name":"기코뉴스 — 실시간 이슈 브리핑","description":"기코뉴스는 국내외 주요 이슈를 실시간으로 정리해 전하는 뉴스 브리핑 사이트입니다. 오늘의 핵심 뉴스와 배경 설명을 한눈에 확인하세요.","inLanguage":"ko","publisher":{"@id":"https://giko-news.techpawz.com/#organization"}},{"@type":"Organization","@id":"https://giko-news.techpawz.com/#organization","name":"기코뉴스","url":"https://giko-news.techpawz.com/"}]}</script>
+</head>
+<body>
+
+<a class="sr" href="#main">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="/"><span class="brand__dot"></span>기코뉴스</a>
+    <span class="brand__sub">매일 2회 갱신</span>
+    <nav class="nav" aria-label="섹션 바로가기">
+      <a href="#deals">특가 딜</a>
+      <a href="#flight">항공권</a>
+      <a href="#hotel">숙박</a>
+      <a href="#goods">필수품</a>
+      <a href="#airport">공항</a>
+    </nav>
+    <time class="topbar__date num" id="topDate">—</time>
+    <a class="btn btn--primary btn--sm topbar__cta" href="#deals" data-track="cta-top">특가 보기</a>
+  </div>
+</header>
+
+<!-- ══════════ 상단 광고 ══════════ -->
+<div class="adwrap">
+  <div class="wrap adwrap__in">
+    <span class="adwrap__label">AD</span>
+    <div class="adslot" data-slot="top"></div>
+  </div>
+</div>
+<!-- 2026-10-30 GIKONEWS-CONVERSION-01: 정적 <span class="adslot__note">광고 영역</span> 제거(초기 노출 플레이스홀더 문제).
+     슬롯 부재 시/미채움 시 동작은 JS mountAds()·watchAds()가 담당한다(미채움이면 .adwrap 전체 숨김 — "광고 영역"
+     플레이스홀더 문구는 어디에도 노출하지 않는다). -->
+
+<main id="main" class="wrap">
+
+  <!-- ══════════ 히어로 ══════════ -->
+  <section class="hero">
+    <div class="hero__grid">
+      <div>
+        <span class="kicker">속보 · 오늘의 숫자</span>
+        <h1>오늘의 <em>최저가</em>와<br>지금의 <em>공항</em>을 헤드라인으로</h1>
+        <p class="hero__sub">기코뉴스는 항공권·숙소·여행 필수품·마감 임박 특가·공항 혼잡을 하루 두 번 수집합니다.
+          숫자가 바뀔 때마다 지면을 고칩니다. 읽는 대신 오늘의 값부터 누르세요.</p>
+        <div class="hero__cta">
+          <!-- 2026-10-30: '오늘의 딜' → '마감 임박 특가' (이유몰 전환). 원문 주석: <a class="btn btn--primary btn--lg" href="#deals" data-track="cta-hero-deals">오늘의 딜 <span class="btn__arw">→</span></a> -->
+          <a class="btn btn--primary btn--lg" href="#deals" data-track="cta-hero-deals">마감 임박 특가 <span class="btn__arw">→</span></a>
+          <a class="btn btn--ghost btn--lg" href="#flight" data-track="cta-hero-flight">항공권 최저가 <span class="btn__arw">→</span></a>
+          <a class="btn btn--ghost btn--lg" href="#airport" data-track="cta-hero-airport">공항 혼잡 <span class="btn__arw">→</span></a>
+        </div>
+        <div class="hero__meta">
+          <span class="chip" id="chipWhen">수집 —</span>
+          <span class="chip">출처 9개 사이트 + 공항 실측</span>
+          <span class="chip">가격은 수집 시점 값</span>
+        </div>
+      </div>
+      <figure class="hero__fig">
+        <a id="heroLink" href="#deals" aria-label="오늘의 특가 보기">
+          <img id="heroImg" class="hero__img" alt="" decoding="async">
+          <span class="hero__badge" id="heroBadge">오늘의 특가</span>
+        </a>
+        <figcaption id="heroCap">오늘의 특가</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ══════════ 빠른 수치 (4 타일 = 4 클릭 지점) ══════════ -->
+  <section class="tiles" aria-label="지금 이 숫자">
+    <a class="tile" href="#airport" data-track="tile-t1">
+      <span class="tile__k">인천 T1 대기</span>
+      <span class="tile__v num" id="tT1">—</span>
+      <span class="tile__m" id="tT1m">—</span>
+      <span class="tile__go">실시간 보기 →</span>
+    </a>
+    <a class="tile" href="#airport" data-track="tile-t2">
+      <span class="tile__k">인천 T2 대기</span>
+      <span class="tile__v num" id="tT2">—</span>
+      <span class="tile__m" id="tT2m">—</span>
+      <span class="tile__go">실시간 보기 →</span>
+    </a>
+    <a class="tile" href="#hotel" data-track="tile-hotel">
+      <span class="tile__k">오늘 숙박 최저가</span>
+      <span class="tile__v num" id="tHotel">—</span>
+      <span class="tile__m" id="tHotelm">—</span>
+      <span class="tile__go">숙박 보기 →</span>
+    </a>
+    <a class="tile" href="#flight" data-track="tile-flight">
+      <span class="tile__k">항공권 최저가</span>
+      <span class="tile__v num" id="tFlight">—</span>
+      <span class="tile__m" id="tFlightm">—</span>
+      <span class="tile__go">항공권 보기 →</span>
+    </a>
+  </section>
+
+  <!-- ══════════ 특가 딜 (이유몰 마감 임박 · adpick 제휴 · deals.json 연동) ══════════
+       2026-10-30 GIKONEWS-CONVERSION-01: 토스쇼핑 딜(2205c)은 캠페인 잠정 중단(2026-10-30 00:00)으로
+       코드를 주석 보존하고 이유몰(4d9b1)로 교체했다. 상품은 data/deals.json 1개 파일로 관리하며
+       교체 SOP: README '딜 교체 방법' — JSON 1줄 수정 + scripts/push_deals.sh (5분 이내).
+       토스 재개 시: ① 이 주석의 원본 블록 복원 ② renderDeals 폴백(N.toss) 복구 ③ build_data 토스 수집 재개.
+       원본(주석 보존):
+         <section class="sec" id="deals">
+           <div class="sec__h">
+             <h2>오늘의 딜</h2>
+             <span id="dealCount">—</span>
+             <a class="btn btn--ink btn--sm" href="https://tosssh.informationhot.kr/" target="_blank" rel="noopener"
+                data-track="cta-deals-all">딜 더 보기 <span class="btn__arw">→</span></a>
+           </div>
+           <p class="sec__desc">버튼을 누르면 애드픽 제휴링크로 상품 페이지가 열립니다. 구매가 일어나면 운영자에게 수수료가 붙고, 이용자에게 추가 비용은 없습니다.</p>
+           <p class="sec__note" id="dealNote" hidden></p>
+           <div class="deals" id="dealList"></div>
+         </section>
+  -->
+  <section class="sec" id="deals">
+    <div class="sec__h">
+      <h2>뉴스에서 본 가격, 여기서 바로 산다</h2>
+      <span id="dealCount">—</span>
+      <a class="btn btn--ink btn--sm" href="https://bitl.bz/v9vyRF" target="_blank"
+         rel="noopener noreferrer sponsored" data-track="cta-deals-all">이유몰 전체 보기 <span class="btn__arw">→</span></a>
+    </div>
+    <p class="sec__desc">뉴스에 나온 가치를 눈으로 확인하는 게 아니라 사는 결정까지 한 페이지에서. <b>유통기한 임박순</b>으로 정렬했고, 소비기한이 지나거나 품절되면 그날 안에 내립니다.</p>
+    <p class="sec__note" id="dealNote" hidden></p>
+    <div class="deals" id="dealList"></div>
+    <!-- 제휴 고지는 이 사이트에서 이 1곳만 노출한다(카드별 고지·푸터 고지 제거 — 지시서 §6.5) -->
+    <p class="sec__note" id="dealDisclosure" style="margin-top:14px"><b>제휴 고지</b> — 이 섹션의 링크는 애드픽 제휴 링크입니다.
+      구매가 발생하면 운영자에게 소정의 수수료가 지급되며 <b>이용자에게 추가 비용은 발생하지 않습니다</b>.
+      상품 정보(가격·재고·소비기한)는 수집 시점 실측이며 판매처 기준이라 실제 결제와 다를 수 있습니다.</p>
+  </section>
+
+  <!-- ══════════ 중간 광고 ══════════ -->
+  <div class="adwrap adwrap--in">
+    <div class="wrap adwrap__in">
+      <span class="adwrap__label">AD</span>
+      <div class="adslot" data-slot="mid"></div>
+    </div>
+  </div>
+
+  <!-- ══════════ 항공권 ══════════ -->
+  <section class="sec" id="flight">
+    <div class="sec__h">
+      <h2>항공권 최저가</h2>
+      <span>수집 시점 가격 · 왕복/편도</span>
+      <a class="btn btn--ghost btn--sm" href="https://tour.informationhot.kr/" target="_blank" rel="noopener"
+         data-track="cta-flight-all">항공권 더 보기 <span class="btn__arw">→</span></a>
+    </div>
+    <div class="cards" id="flightList"></div>
+  </section>
+
+  <!-- ══════════ 숙박 ══════════ -->
+  <section class="sec" id="hotel">
+    <div class="sec__h">
+      <h2>오늘 밤 숙박</h2>
+      <span id="hotelWhen2">—</span>
+      <a class="btn btn--ghost btn--sm" href="https://hotel.informationhot.kr/" target="_blank" rel="noopener"
+         data-track="cta-hotel-all">숙박 더 보기 <span class="btn__arw">→</span></a>
+    </div>
+    <div class="cards" id="hotelList"></div>
+  </section>
+
+  <!-- ══════════ 여행 필수품 ══════════ -->
+  <section class="sec" id="goods">
+    <div class="sec__h">
+      <h2>여행 필수품 최저가</h2>
+      <span>출처 사이트별 최저가</span>
+      <a class="btn btn--ghost btn--sm" href="https://tourappliance.informationhot.kr/" target="_blank" rel="noopener"
+         data-track="cta-goods-all">필수품 더 보기 <span class="btn__arw">→</span></a>
+    </div>
+    <div class="cards" id="goodsList"></div>
+  </section>
+
+  <!-- ══════════ 지식 서비스(크몽) 섹션 — 2026-10-30 삭제 (GIKONEWS-CONVERSION-01) ══════════
+       크몽은 제외 7몰 중 하나라 정책 위반 → 전체 삭제. 백업:
+       index.html.bak.20261030.pre-eyou + git 이력(삭제 전 커밋). 정책 변경 시 백업에서 복구.
+       원본 구조 요약(복구용): <section class="sec" id="kmong"> 지식 서비스 · 크몽 | kmongCount |
+       kmongAll(크몽 전체 보기, rel sponsored · offer=b3347) | sec__desc 5만원 이상 필터 고지 | #kmongList -->
+
+  <!-- ══════════ 공항 ══════════ -->
+  <section class="sec" id="airport">
+    <div class="sec__h">
+      <h2>인천공항 실측</h2>
+      <span>국토교통부 공항 데이터</span>
+      <a class="btn btn--ghost btn--sm" href="https://airport.informationhot.kr/" target="_blank" rel="noopener"
+         data-track="cta-airport-all">공항 더 보기 <span class="btn__arw">→</span></a>
+    </div>
+    <div class="cards" id="airportList"></div>
+  </section>
+
+  <!-- ══════════ 숫자 팩토 ══════════ -->
+  <section class="sec" id="facts">
+    <div class="sec__h"><h2>숫자로 보는 우리 서비스</h2><span>정적 집계</span></div>
+    <div class="facts" id="factList"></div>
+  </section>
+
+  <!-- ══════════ 하단 광고 ══════════ -->
+  <div class="adwrap adwrap--in">
+    <div class="wrap adwrap__in">
+      <span class="adwrap__label">AD</span>
+      <div class="adslot" data-slot="bottom"></div>
+    </div>
+  </div>
+
+  <div class="notice" id="notice" hidden>
+    <span>⚠︎</span>
+    <div><b>일부 값이 갱신되지 않았습니다.</b> <span id="noticeText"></span></div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__cta">
+      <h3>오늘의 값을 지금 확인하세요</h3>
+      <a class="btn btn--primary" href="#deals" data-track="cta-foot-deals">특가 보기 <span class="btn__arw">→</span></a>
+      <!-- 2026-10-21: '전체 허브로' 버튼 삭제 — 대상 hub.informationhot.kr 은 NXDOMAIN(죽은 도메인).
+           실제 허브는 landing.informationhot.kr 이며, 푸터 링크는 그쪽으로 연결한다. -->
+    </div>
+    <div class="foot__cols">
+      <div class="foot__col">
+        <h4>여행</h4>
+        <a href="https://tour.informationhot.kr/" target="_blank" rel="noopener">항공권 tour</a>
+        <a href="https://tour-mrt.informationhot.kr/" target="_blank" rel="noopener">항공권 tour-mrt</a>
+        <a href="https://weekend.informationhot.kr/" target="_blank" rel="noopener">주말 항공권</a>
+        <a href="https://hotel.informationhot.kr/" target="_blank" rel="noopener">숙박</a>
+        <a href="https://airport.informationhot.kr/" target="_blank" rel="noopener">인천공항</a>
+      </div>
+      <div class="foot__col">
+        <h4>쇼핑·라이프</h4>
+        <!-- 토스쇼핑 오늘의 딜 링크 — 2026-10-30 주석 처리(캠페인 잠정 중단). 재개 시 아래 주석을 해제한다.
+        <a href="https://tosssh.informationhot.kr/" target="_blank" rel="noopener">토스쇼핑 오늘의 딜</a>
+        -->
+        <a href="https://bitl.bz/v9vyRF" target="_blank" rel="nofollow noopener">이유몰 특가</a>
+        <a href="https://tourappliance.informationhot.kr/" target="_blank" rel="noopener">여행 필수품</a>
+        <a href="https://landing.informationhot.kr/" target="_blank" rel="noopener">허브 랜딩</a>
+        <a href="https://landing.informationhot.kr/" target="_blank" rel="noopener">정보 허브</a>
+      </div>
+      <div class="foot__col">
+        <h4>이 사이트</h4>
+        <a href="#deals">특가 딜</a>
+        <a href="#flight">항공권</a>
+        <a href="#hotel">숙박</a>
+        <a href="#goods">여행 필수품</a>
+        <a href="#airport">공항</a>
+      </div>
+    </div>
+    <div class="foot__meta">
+      <b>기코뉴스</b>
+      <span>giko-news.techpawz.com</span>
+      <span class="num" id="footStamp">—</span>
+    </div>
+    <p class="foot__disc">기코뉴스에 표시되는 가격·재고·혼잡도는 <b>수집 시점의 실제 값</b>이며, 표시 가격과 실제 판매가는 다를 수 있습니다.
+      <!-- 제휴 수수료 고지는 특가 딜 섹션 하단 1곳으로 통합 (2026-10-30 GIKONEWS-CONVERSION-01 §6.5) -->
+      광고 영역은 Google AdSense 가 제공하며, 제휴 링크와 광고 링크의 클릭은 서로 독립적입니다.</p>
+  </div>
+</footer>
+
+<!-- ══════════ 모바일 고정 CTA 바 ══════════ -->
+<div class="stickybar" aria-label="바로가기">
+  <a class="btn btn--primary" href="#deals" data-track="cta-bar-deals">특가 딜</a>
+  <a class="btn btn--ghost" href="#flight" data-track="cta-bar-flight">항공권</a>
+  <a class="btn btn--ghost" href="#airport" data-track="cta-bar-airport">공항</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var FLIGHT_HOSTS = {
+    tour: "https://tour.informationhot.kr/",
+    weekend: "https://weekend.informationhot.kr/",
+    tourmrt: "https://tour-mrt.informationhot.kr/"
+  };
+  var FLIGHT_LABEL = { tour:"투어 핫딜", weekend:"주말 출발 특가", tourmrt:"마이리얼트립 특가" };
+  var GOODS_HOSTS = {
+    tourappliance: "https://tourappliance.informationhot.kr/",
+    tosssh: "https://tosssh.informationhot.kr/"
+  };
+  var GOODS_LABEL = { tourappliance:"여행 필수품", tosssh:"토스쇼핑" };
+  var AFF_ATTR = ' target="_blank" rel="sponsored nofollow noopener"';
+  /* 이유몰 특가 상태 — data/deals.json 전문 또는 "FAIL"(로딩 실패).
+     news.json 과 완전히 분리돼 있어(§5.1 관심사 분리) 어느 하나가 실패해도 다른 쪽은 정상 동작한다. */
+  var DEALS_STATE = null;
+
+  function esc(s){
+    return String(s==null?"":s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; });
+  }
+  function fmt(v){
+    if(v==null||v==="") return "—";
+    var n=Number(String(v).replace(/[^\d.-]/g,""));
+    return isNaN(n) ? String(v) : n.toLocaleString("ko-KR");
+  }
+  function won(v){ return fmt(v) + "원"; }
+  var KST = { timeZone:"Asia/Seoul" };
+  function parts(iso, opts){
+    if(!iso) return null;
+    var d=new Date(iso); if(isNaN(d)) return null;
+    var p={}; new Intl.DateTimeFormat("en-GB", Object.assign({...KST, ...opts}, {hourCycle:"h23"}))
+      .formatToParts(d).forEach(function(x){ p[x.type]=x.value; });
+    return p;
+  }
+  function dLabel(iso){ var p=parts(iso,{year:"numeric",month:"2-digit",day:"2-digit"});
+    return p ? (p.year+"년 "+Number(p.month)+"월 "+Number(p.day)+"일") : "—"; }
+  function hm(iso){ var p=parts(iso,{hour:"2-digit",minute:"2-digit"});
+    return p ? (p.hour+":"+p.minute) : "—"; }
+  function mdhm(iso){ var p=parts(iso,{month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"});
+    return p ? (Number(p.month)+"."+Number(p.day)+" "+p.hour+":"+p.minute) : "—"; }
+  function track(kind, label){
+    try{ gtag("event", kind, { label: label||"" }); }catch(e){}
+  }
+  // data-track 속성이 있는 요소 클릭을 GA4 이벤트로 보낸다(딜 CTA 는 giko_deal).
+  document.addEventListener("click", function(ev){
+    var el = ev.target && ev.target.closest ? ev.target.closest("[data-track]") : null;
+    if(!el) return;
+    track("giko_click", el.getAttribute("data-track"));
+  }, false);
+
+  /* ─────────── 광고 마운트 (SLOTS 객체) ─────────── */
+  function mountAds(){
+    if(typeof ADS_CLIENT === "undefined") return;
+    var hosts = document.querySelectorAll(".adslot[data-slot]");
+    for(var i=0;i<hosts.length;i++){
+      var host = hosts[i];
+      var key = host.getAttribute("data-slot");
+      var slot = (typeof SLOTS !== "undefined" && SLOTS[key]) ? SLOTS[key] : "";
+      if(!slot){
+        // 슬롯 id 가 없으면 띠 전체를 접는다 — "광고 영역" 플레이스홀더 문구를 노출하지 않는다(지시서 §6.4).
+        var wrapNone = host.closest(".adwrap");
+        if(wrapNone) wrapNone.style.display = "none";
+        continue;
+      }
+      host.innerHTML = '<ins class="adsbygoogle" style="display:block" data-ad-client="'+ADS_CLIENT+'"'
+        + ' data-ad-slot="'+esc(slot)+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+      try{ (window.adsbygoogle = window.adsbygoogle || []).push({}); }catch(e){}
+    }
+  }
+  function watchAds(){
+    var ins = document.querySelectorAll(".adslot ins.adsbygoogle");
+    var tries = 0;
+    var iv = setInterval(function(){
+      tries++;
+      var pending = 0;
+      for(var i=0;i<ins.length;i++){
+        var el = ins[i];
+        if(el.getAttribute("data-ad-status") === "unfilled"){
+          // 미채움: ins 만 숨기고 띠(.adwrap) 전체를 접어서 빈 띠/플레이스홀더가 보이지 않게 한다.
+          el.style.display = "none";
+          var wrap = el.closest(".adwrap");
+          if(wrap && wrap.style.display !== "none") wrap.style.display = "none";
+        } else if(!el.getAttribute("data-ad-status")){
+          pending++;
+        }
+      }
+      if(pending === 0 || tries > 24){ clearInterval(iv); }
+    }, 2500);
+  }
+  mountAds();
+  window.addEventListener("load", watchAds);
+
+  /* ─────────── 특가 딜 카드 (이유몰 · data/deals.json 연동 · 2026-10-30 GIKONEWS-CONVERSION-01) ───────────
+     - 상품 관리는 data/deals.json(items)만으로 한다: 추가/제거/순서 변경 코드 수정 불필요.
+     - 긴급성 배지는 파일의 실측값(expiry/stock/sold) 기반만 사용한다 — 실측 없는 "마감 임박" 표기 금지(§7).
+     - 유통기한이 지난 상품은 렌더에서 자동 제외(수동 교체 기다리지 않는 방어선 — §4.1).
+     - 로딩 실패 → "새 특가 준비 중" 메시지(빈 칸 금지 §5.2) · 유효 상품 0개 → 섹션 자체 숨김(빈 섹션 금지).
+     - 토스쇼핑(2205c) 폴백: 캠페인 잠정 중단 → 폴백도 제거. 재개 시 위 deals 섹션 주석의 원본으로 복구. */
+  var dKST = new Date(Date.now() + 9*3600*1000);   // 오늘(KST, 이 페이지 수식의 기준일)
+  function dDay(iso){
+    var p = parts(iso, {year:"numeric", month:"2-digit", day:"2-digit"});
+    if(!p) return null;
+    var dEnd = new Date(Date.UTC(Number(p.year), Number(p.month)-1, Number(p.day), 14, 59));
+    var today = new Date(Date.UTC(dKST.getFullYear(), dKST.getMonth(), dKST.getDate(), 14, 59));
+    return Math.round((dEnd - today) / 86400000);
+  }
+  var EXPIRY_SOON_DAYS = 7;
+  var DEALS_TARGET = 8;
+  function renderDeals(D){
+    var host = $("dealList"); if(!host) return;
+    var sec = document.getElementById("deals");
+    if(D === "FAIL"){                                  // deals.json 로딩 실패 → 빈 칸 대신 안내 메시지(§5.2)
+      sec.style.display = "";
+      $("dealCount").textContent = "준비 중";
+      host.innerHTML = '<div class="icard"><p class="icard__m">새 특가를 준비하고 있어요. 잠시 후 다시 확인해 주세요.</p></div>';
+      return;
+    }
+    var active = (D && D.active)?D.active:(D && D.items?D.items:[]);  // 하위 호환
+    var reserve = (D && D.reserve)?D.reserve:[];
+    var items=[], excluded=0, promoted=0;
+    /* 1) active 중 유효한 것만: 유통기한 지난·임박(D-7이내)·재고0 제외 */
+    for(var i=0;i<active.length;i++){
+      var p=active[i], dd=dDay(p.expiry);
+      if(dd===null || dd<0 || dd>EXPIRY_SOON_DAYS){
+        if(typeof p.stock!=="number" || p.stock<=0){ excluded++; continue; }
+        items.push(p);
+      } else {
+        excluded++;
+      }
+    }
+    /* 2) 부족분만큼 reserve에서 승격 (목표 8개, D-8 이상 신선한 것만) */
+    var need = DEALS_TARGET - items.length;
+    if(need>0){
+      for(var j=0;j<reserve.length && need>0;j++){
+        var r=reserve[j], dd=dDay(r.expiry);
+        if(dd===null || dd<0 || dd>EXPIRY_SOON_DAYS){
+          if(typeof r.stock!=="number" || r.stock<=0) continue;
+          items.push(r);
+          promoted++;
+          need--;
+        }
+      }
+    }
+    if(excluded>0 || promoted>0){
+      console.log("[deal] excluded="+excluded+" promoted="+promoted+" showing="+items.length);
+    }
+    if(!items.length){                                 // 전부 만료 → 빈 섹션 노출 금지 → 섹션 숨김
+      sec.style.display = "none";
+      return;
+    }
+    $("dealCount").textContent = items.length + "건 · 마감 임박순 · 애드픽 제휴";
+    host.innerHTML = items.map(function(p, i){
+      var url = p.affiliate_url || p.product_url || "";
+      var dd = dDay(p.expiry);
+      var urgent = (dd != null && dd >= 0 && dd <= 14);
+      var disc = p.discount_rate ? ('<span class="deal__tag">'+esc(fmt(p.discount_rate))+'% ↓</span>') : "";
+      var tag = urgent
+        ? '<span class="deal__tag"> 유통기한 D-'+esc(fmt(dd))+'</span>'          // 클릭 유도 배지: 실측 소비기한
+        : disc;
+      var extraPct = (urgent && p.discount_rate)
+        ? '<span class="deal__was" style="text-decoration:none;color:var(--signal-ink);font-weight:800">'
+          + esc(fmt(p.discount_rate)) + '%↓</span>' : "";
+      var stock = (p.stock != null)
+        ? '<span class="deal__ship">재고 '+esc(fmt(p.stock))+'개</span>' : '';
+      var img = p.image
+        ? '<img class="deal__img" src="'+esc(p.image)+'" alt="'+esc(p.name||"")+'" loading="lazy" decoding="async"'
+          + ' onerror="this.onerror=null;this.src=\'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22375%22%3E%3Crect width=%22600%22 height=%22375%22 fill=%22%23EDEAE1%22/%3E%3Ctext x=%22300%22 y=%22195%22 font-size=%2228%22 fill=%22%236B737C%22 text-anchor=%22middle%22 font-family=%22sans-serif%22%3E%EC%9D%B4%EB%AF%B8%EC%A7%80 %EC%97%86%EC%9D%8C%3C/text%3E%3C/svg%3E\'">'
+        : '<div class="deal__img" style="background:var(--panel-2)"></div>';
+      var inner = tag
+        + stock
+        + '<a href="'+esc(url)+'"'+AFF_ATTR+' data-track="deal-img-'+esc(p.id||i)+'">'+img+'</a>';
+      var was = p.original_price
+        ? '<span class="deal__was num">'+fmt(p.original_price)+'원</span>' : "";
+      var meta = ['<span>이유몰</span>'];
+      if(p.expiry) meta.push('<span>소비기한 '+esc(p.expiry.slice(5).replace("-", "."))+(dd!=null&&dd>=0?(" (D-"+esc(fmt(dd))+")"):"")+'</span>');
+      if(p.sold != null) meta.push('<span class="num">'+esc(fmt(p.sold))+'개 판매됨</span>');
+      var body = '<div class="deal__body">'
+        + '<a class="deal__t" href="'+esc(url)+'"'+AFF_ATTR+' data-track="deal-title-'+esc(p.id||i)+'">'+esc(p.name||"")+'</a>'
+        + '<div class="deal__meta">'+meta.join("")+'</div>'
+        + '<div class="deal__price"><span class="deal__now num">'+esc(won(p.sale_price))+'</span>'+was+extraPct+'</div>'
+        + '<a class="btn btn--primary btn--block deal__cta" href="'+esc(url)+'"'+AFF_ATTR
+        +   ' data-track="deal-cta-'+esc(p.id||i)+'">지금 사기 <span class="btn__arw">→</span></a>'
+        + '</div>';
+      return '<article class="deal">'+inner+body+'</article>';
+    }).join("");
+  }
+
+  /* ─────────── 항공권 카드 ─────────── */
+  function renderFlights(N){
+    var host = $("flightList"); if(!host) return;
+    var f = N.flights || {};
+    var order = ["tour","weekend","tourmrt"];
+    var html = order.map(function(k){
+      var d = f[k] || {}; var b = d.best;
+      if(!b || b.price==null) return "";
+      var url = FLIGHT_HOSTS[k] || "#";
+      var dep = b.departure ? String(b.departure).slice(5,16).replace("T"," ") : "—";
+      return '<article class="icard">'
+        + '<div class="icard__top"><span class="icard__cat">'+esc(FLIGHT_LABEL[k]||k)+'</span>'
+        +   '<span class="icard__when">'+esc(hm(d.generated_at))+' 갱신</span></div>'
+        + '<h3 class="icard__t">'+esc(b.city||"")+'행 '+esc(b.airline||"")+'</h3>'
+        + '<div class="icard__v num">'+esc(fmt(b.price))+'<small>원</small></div>'
+        + '<div class="icard__m">출발 '+esc(dep)+esc(b.stops===0?" · 직항":(b.stops>0?(" · "+b.stops+"회 경유"):""))
+        +   ' · '+esc(b.trip_type==="rt"?"왕복":"편도")+' · '+esc(fmt(d.count))+'건 중 최저</div>'
+        + '<div class="icard__rows"><div class="irow"><span>평균가</span><b class="num">'
+        +   esc(b.avg_price!=null?won(b.avg_price):"—")+'</b></div></div>'
+        + '<a class="btn btn--ink btn--block icard__cta" href="'+esc(url)+'" target="_blank" rel="noopener"'
+        +   ' data-track="flight-cta-'+esc(k)+'">이 항공권 보기 <span class="btn__arw">→</span></a>'
+        + '</article>';
+    }).join("");
+    host.innerHTML = html || '<div class="icard"><p class="icard__m">항공권 값을 못 가져왔습니다.</p></div>';
+  }
+
+  /* ─────────── 숙박 카드 ─────────── */
+  function renderHotel(N){
+    var host = $("hotelList"); if(!host) return;
+    var h = N.hotel || {}; var b = h.best;
+    $("hotelWhen2").textContent = h.check_in ? (h.check_in+" ~ "+h.check_out+" · "+hm(h.generated_at)+" 갱신") : "—";
+    if(!b || b.price==null){
+      host.innerHTML = '<div class="icard"><p class="icard__m">숙박 값을 못 가져왔습니다.</p></div>'; return;
+    }
+    host.innerHTML = '<article class="icard">'
+      + '<div class="icard__top"><span class="icard__cat icard__cat--gold">오늘 최저</span>'
+      +   '<span class="icard__when">'+esc(hm(h.generated_at))+' 갱신</span></div>'
+      + '<h3 class="icard__t">'+esc(b.name||"")+'</h3>'
+      + '<div class="icard__v num">'+esc(fmt(b.price))+'<small>원</small></div>'
+      + '<div class="icard__m">'+esc(b.region||"")+' · 별점 '+esc(b.star||"—")+' · 리뷰 '+esc(b.review||"—")+'</div>'
+      + '<div class="icard__rows">'
+      +   '<div class="irow"><span>체크인</span><b>'+esc(h.check_in||"—")+'</b></div>'
+      +   '<div class="irow"><span>체크아웃</span><b>'+esc(h.check_out||"—")+'</b></div>'
+      +   '<div class="irow"><span>후보</span><b class="num">'+esc(fmt(h.count))+'개</b></div></div>'
+      + '<a class="btn btn--primary btn--block icard__cta" href="https://hotel.informationhot.kr/" target="_blank" rel="noopener"'
+      +   ' data-track="hotel-cta">숙박 예약 보기 <span class="btn__arw">→</span></a>'
+      + '</article>';
+  }
+
+  /* ─────────── 필수품 카드 ─────────── */
+  function renderGoods(N){
+    var host = $("goodsList"); if(!host) return;
+    var g = N.goods || {};
+    // 토스쇼핑(tosssh) 카드 — 2026-10-30 캠페인 잠정 중단으로 제외(주석 보존, 재개 시 복구):
+    // var order = ["tourappliance","tosssh"];
+    var order = ["tourappliance"];
+    host.innerHTML = order.map(function(k){
+      var d = g[k] || {}; var b = d.best;
+      if(!b || b.price==null) return "";
+      var url = GOODS_HOSTS[k] || "#";
+      var was = b.orig ? ('<span class="deal__was num">'+fmt(b.orig)+'원</span>') : "";
+      return '<article class="icard">'
+        + '<div class="icard__top"><span class="icard__cat">'+esc(GOODS_LABEL[k]||k)+'</span>'
+        +   '<span class="icard__when">'+esc(hm(d.generated_at))+' 갱신</span></div>'
+        + '<h3 class="icard__t">'+esc(b.name||"")+'</h3>'
+        + '<div class="icard__v num">'+esc(fmt(b.price))+'<small>원</small>'+was+'</div>'
+        + '<div class="icard__m">'+esc(b.discount!=null?("할인 "+b.discount+"%"):"출처 "+esc(fmt(d.count))+"개 중 최저")+'</div>'
+        + '<a class="btn btn--ink btn--block icard__cta" href="'+esc(url)+'" target="_blank" rel="noopener"'
+        +   ' data-track="goods-cta-'+esc(k)+'">이 상품 보기 <span class="btn__arw">→</span></a>'
+        + '</article>';
+    }).join("") || '<div class="icard"><p class="icard__m">필수품 값을 못 가져왔습니다.</p></div>';
+  }
+
+  /* ─────────── 공항 카드 ─────────── */
+  function renderAirport(N){
+    var host = $("airportList"); if(!host) return;
+    var a = N.airport || {};
+    var cg = a.congestion || {}; var pk = (a.parking || {}).T1 || {};
+    var html = ["T1","T2"].map(function(t){
+      var c = cg[t]; if(!c) return "";
+      var when = c.updated_at ? String(c.updated_at).slice(8,10)+":"+String(c.updated_at).slice(10,12) : "—";
+      var ok = (c.level==="여유"||c.level==="보통");
+      return '<article class="icard">'
+        + '<div class="icard__top"><span class="icard__cat '+(ok?"icard__cat--live":"")+'">'+esc(c.level||"—")+'</span>'
+        +   '<span class="icard__when">'+esc(when)+' 갱신</span></div>'
+        + '<h3 class="icard__t">인천공항 '+esc(t)+'</h3>'
+        + '<div class="icard__v num">'+esc(c.wait!=null?c.wait:"—")+'<small>분 대기</small></div>'
+        + '<div class="bar '+(ok?"bar--ok":"")+'"><i data-pct="'+(c.best_gate_wait?Math.min(100,Number(c.best_gate_wait)*10):40)+'"></i></div>'
+        + '<div class="icard__rows">'
+        +   '<div class="irow"><span>이용객</span><b class="num">'+esc(fmt(c.people))+'명</b></div>'
+        +   '<div class="irow"><span>빠른 게이트</span><b>'+esc(c.best_gate||"—")+'</b></div></div>'
+        + '<a class="btn btn--ghost btn--block icard__cta" href="https://airport.informationhot.kr/" target="_blank" rel="noopener"'
+        +   ' data-track="airport-cta-'+esc(t)+'">공항 혼잡도 실시간 보기 <span class="btn__arw">→</span></a>'
+        + '</article>';
+    }).join("");
+    if(pk && pk.available!=null){
+      html += '<article class="icard">'
+        + '<div class="icard__top"><span class="icard__cat">주차</span><span class="icard__when">T1</span></div>'
+        + '<h3 class="icard__t">T1 주차장</h3>'
+        + '<div class="icard__v num">'+esc(fmt(pk.available))+'<small>면</small></div>'
+        + '<div class="bar bar--ok"><i data-pct="'+esc(pk.pct||0)+'"></i></div>'
+        + '<div class="icard__rows">'
+        +   '<div class="irow"><span>전체</span><b class="num">'+esc(fmt(pk.total))+'면</b></div>'
+        +   '<div class="irow"><span>잔여율</span><b class="num">'+esc(pk.pct||"—")+'%</b></div></div>'
+        + '<a class="btn btn--ghost btn--block icard__cta" href="https://airport-park.informationhot.kr/" target="_blank" rel="noopener"'
+        +   ' data-track="airport-cta-parking">주차장 혼잡도 보기 <span class="btn__arw">→</span></a>'
+        + '</article>';
+    }
+    host.innerHTML = html || '<div class="icard"><p class="icard__m">공항 값을 못 가져왔습니다.</p></div>';
+    setTimeout(function(){
+      var bars = document.querySelectorAll(".bar > i[data-pct]");
+      for(var i=0;i<bars.length;i++){
+        var p = Math.max(4, Math.min(100, Number(bars[i].getAttribute("data-pct"))||0));
+        bars[i].style.width = p+"%";
+      }
+    }, 120);
+  }
+
+  /* ─────────── 숫자 팩토 ─────────── */
+  function renderFacts(N){
+    var host = $("factList"); if(!host) return;
+    var f = N.facts || {};
+    // 달력·아이폰 타일은 2026-10-21 지시로 삭제 — 노마드만 남는다.
+    var nomad = f.nomad || {};
+    var rows = [
+      { v: fmt(nomad.cities), t:"노마드 도시", m:"장기 체류 도시 데이터", u:"https://nomad.informationhot.kr/" }
+    ];
+    host.innerHTML = rows.map(function(r,i){
+      return '<a class="fact" href="'+esc(r.u)+'" target="_blank" rel="noopener" data-track="fact-'+i+'">'
+        + '<span class="fact__v num">'+esc(r.v)+'</span>'
+        + '<span><span class="fact__t">'+esc(r.t)+'</span><br><span class="fact__m">'+esc(r.m)+'</span></span>'
+        + '<span class="fact__go">보러가기 →</span></a>';
+    }).join("");
+  }
+
+  /* 지식 서비스(크몽) 렌더러 — 2026-10-30 삭제 (GIKONEWS-CONVERSION-01: 크몽 = 제외 7몰, 정책 위반).
+     원본 renderKmong(N) 함수 전문은 백업 index.html.bak.20261030.pre-eyou 와 git 이력에 보존돼 있다.
+     복구 요약: #kmong 섹션(HTML 백업) + #kmongList 렌더 + news.json의 kmong.items(offer=b3347)를 그대로 사용했다. */
+
+  function render(N){
+    var gen = N.generated_at;
+    var nowIso = new Date().toISOString();
+    $("topDate").textContent = dLabel(nowIso) + " " + hm(nowIso);
+    $("chipWhen").textContent = "수집 " + dLabel(gen) + " " + hm(gen);
+    $("footStamp").textContent = "수집 " + dLabel(gen) + " " + hm(gen);
+
+    var cg = (((N.airport||{}).congestion)||{});
+    var c1 = cg.T1 || {}, c2 = cg.T2 || {};
+    $("tT1").textContent = c1.wait!=null ? (c1.wait+"분") : "—";
+    $("tT1m").textContent = c1.level ? ("혼잡 "+c1.level+" · "+fmt(c1.people)+"명") : "—";
+    $("tT2").textContent = c2.wait!=null ? (c2.wait+"분") : "—";
+    $("tT2m").textContent = c2.level ? ("혼잡 "+c2.level+" · "+fmt(c2.people)+"명") : "—";
+
+    var h = N.hotel || {};
+    $("tHotel").textContent = (h.best && h.best.price!=null) ? fmt(h.best.price)+"원" : "—";
+    $("tHotelm").textContent = h.best && h.best.name ? h.best.name : "—";
+
+    var fl = ((N.flights||{}).tour)||{};
+    $("tFlight").textContent = (fl.best && fl.best.price!=null) ? fmt(fl.best.price)+"원" : "—";
+    $("tFlightm").textContent = fl.best ? ((fl.best.city||"")+"행 · "+fmt(fl.count)+"건 중 최저") : "—";
+
+    /* 히어로 대표 이미지 — 1순위: 이유몰 특가 1건(data/deals.json, 마감 임박).
+       2순위 폴백(토스 재개 대비, 주석 보존): news.json 의 toss.products[0].
+       둘 다 없으면 이미지 영역은 숨긴다(빈 칸 금지). */
+    var top = null, topKind = "";
+    if(DEALS_STATE && DEALS_STATE.items && DEALS_STATE.items.length){
+      var hi0 = DEALS_STATE.items[0];
+      if(hi0.image){ top = { photo: hi0.image, title: hi0.name, url: hi0.affiliate_url || hi0.product_url, price: hi0.sale_price }; topKind = "deal"; }
+    }
+    var hb2 = $("heroBadge");
+    if(hb2 && topKind === "deal"){
+      var dd0 = dDay(DEALS_STATE.items[0].expiry);
+      hb2.textContent = (dd0 != null && dd0 >= 0) ? ("오늘의 특가 · D-" + fmt(dd0)) : "오늘의 특가";
+    }
+    if(!top){
+      top = ((N.toss||{}).products||[])[0];   // 폴백 — 토스 재개 시 자동 복구
+      if(hb2) hb2.textContent = "오늘의 특가";
+    }
+    var hi = $("heroImg"), hc = $("heroCap"), hl = $("heroLink");
+    if(hi && top && top.photo){
+      hi.src = top.photo; hi.alt = top.title || "오늘의 특가";
+      if(hc) hc.innerHTML = '오늘의 특가 · <a href="'+esc(top.url||"#")+'"'+AFF_ATTR+' data-track="hero-caption">'
+        + esc(top.title||"")+'</a> · '+esc(won(top.price));
+      if(hl) hl.href = top.url || "#deals";
+    } else if(hi){ hi.style.display="none"; }
+
+    renderDeals(DEALS_STATE); renderFlights(N); renderHotel(N);
+    renderGoods(N); renderAirport(N); renderFacts(N);
+    // renderKmong(N) 호출 제거 — 크몽 섹션 삭제(2026-10-30). 복구 시 위 주석 요약 + 백업 참조.
+
+    var errs = N.errors || [];
+    if(errs.length){
+      $("notice").hidden = false;
+      $("noticeText").textContent = errs.length + "건: " + errs.slice(0,2).map(function(e){
+        return (e.source||"") + " (" + String(e.error||"").slice(0,60) + ")"; }).join(" / ");
+    }
+  }
+
+  /* 콘텐츠(news.json)와 커머스(deals.json)를 병렬 로드한다 — 지시서 §5.1: 둘 중 하나가 실패해도
+     다른 하나는 정상 동작. news 실패 → 하단 공지로 안내하고 딜은 그대로 렌더.
+     deals 실패 → 특가 섹션에 "새 특가 준비 중" 메시지(빈 칸·무한 로딩 금지 §5.2). */
+  Promise.all([
+    fetch("data/news.json", {cache:"no-cache"}).then(function(r){ return r.json(); }).catch(function(){ return null; }),
+    fetch("data/deals.json", {cache:"no-cache"}).then(function(r){ return r.json(); }).catch(function(){ return null; })
+  ]).then(function(res){
+    var N = res[0], D = res[1];
+    if(D && D.active) DEALS_STATE = D;
+    else if(D === null || D === undefined) DEALS_STATE = "FAIL";
+    if(D && D.active && !D.active.length) DEALS_STATE = D;   // 빈(active=[]) JSON — 섹션 숨김 경로로 처리
+    render(N || {});
+    if(!N){
+      var nv = $("notice"); var nt = $("noticeText");
+      if(nv){ nv.hidden = false; nt.textContent = "콘텐츠 데이터(news.json)를 불러오지 못했습니다. 특가·일부 카드는 그대로 표시됩니다."; }
+    }
+  }).catch(function(){
+    DEALS_STATE = "FAIL";
+    render({});
+  });
+})();
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68b18885c0b130f',t:'MTc5NzA2MTM4Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68b18885c0b130f',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "giko-news",
+  "compatibility_date": "2026-08-20",
+  "assets": {
+    "directory": "./public"
+  },
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "giko-news.techpawz.com",
+      "custom_domain": true
+    }
+  ]
+}
